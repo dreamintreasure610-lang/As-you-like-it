@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>As You Like It — Shakespeare Learning Studio</title>
+<style>
+:root{--ink:#263b31;--green:#526b50;--sage:#71866c;--paper:#f7f5ef;--line:#deded5;--muted:#69736a}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:#28342c;font:16px/1.6 Georgia,serif}
+.wrap{max-width:1000px;margin:auto;padding:24px}
+.hero{background:linear-gradient(135deg,#263b31,#526b50 65%,#a18a63);color:white;border-radius:20px;padding:42px 32px;margin-bottom:25px}
+.eyebrow,.pill{font:11px/1.4 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#71866c}
+.hero .eyebrow{color:#e1e7dd}.hero h1{font-size:clamp(42px,8vw,76px);line-height:1;margin:18px 0}.hero p{max-width:650px;font:16px/1.7 Arial,sans-serif}
+.meta{font:12px Arial,sans-serif;opacity:.8;margin-top:25px}
+h2{font-size:30px;font-weight:normal;margin:10px 0}h3{font-size:22px;font-weight:normal;margin:5px 0}
+p{margin:8px 0}.muted{color:var(--muted);font:14px/1.7 Arial,sans-serif}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 25px}
+button{cursor:pointer;font:13px Arial,sans-serif}
+.tab{border:1px solid var(--line);background:transparent;border-radius:30px;padding:10px 15px;color:#344239}
+.tab.active,.action{background:var(--green);color:white;border-color:var(--green)}
+.section{display:none}.section.active{display:block}
+.panel,.character{background:white;border:1px solid var(--line);border-radius:15px;padding:20px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.character{margin:0}.action{border:0;border-radius:9px;padding:11px 17px;margin-top:12px}
+.pill{margin-bottom:8px}.line{height:1px;background:var(--line);margin:28px 0}
+ul{font:14px/1.9 Arial,sans-serif;color:var(--muted);padding-left:20px}
+textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:14px Arial,sans-serif;resize:vertical}
+.answer{display:block;width:100%;text-align:left;border:1px solid var(--line);background:white;padding:12px;border-radius:10px;margin:8px 0;color:#28342c}
+.answer.correct{background:#e0eee0;border-color:#719879}.answer.wrong{background:#f8e5e2;border-color:#c68a80}
+.progress{height:6px;background:var(--line);border-radius:8px;overflow:hidden;margin:12px 0 20px}.progress span{display:block;height:100%;background:var(--sage);width:20%}
+footer{text-align:center;color:var(--muted);font:12px Arial,sans-serif;padding:20px}
+@media(max-width:600px){.wrap{padding:15px}.hero{padding:30px 22px}.panel{padding:16px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="hero">
+ <div class="eyebrow">The Shakespeare Collection · No. 02</div>
+ <h1>As You<br><i>Like It.</i></h1>
+ <p>A Reading &amp; Discussion Studio — Step into the Forest of Arden, where love, identity, and freedom take on new meanings.</p>
+ <div class="meta">✦ William Shakespeare &nbsp; · &nbsp; ✦ Pastoral Comedy &nbsp; · &nbsp; ✦ c. 1599–1600</div>
+</header>
+<div><div class="eyebrow">Open-access student edition</div><h2>The Learning Studio</h2><p class="muted">Explore the play at your own pace.</p></div>
+<nav class="nav" aria-label="Website sections">
+<button class="tab active" data-tab="home">Home</button><button class="tab" data-tab="background">Background</button><button class="tab" data-tab="plot">Plot</button><button class="tab" data-tab="characters">Characters</button><button class="tab" data-tab="themes">Themes</button><button class="tab" data-tab="discussion">Discussion</button><button class="tab" data-tab="quiz">Quiz</button>
+</nav>
+<section class="section active" id="home">
+ <div class="panel"><div class="pill">Welcome to Arden</div><h2>What if the forest changed everything?</h2><p class="muted">In <i>As You Like It</i>, Shakespeare takes us from a restrictive court to the freedom of the Forest of Arden. Through disguises, romance, friendship, and humor, the characters discover more about themselves and what it means to love.</p><button class="action" data-go="background">Start exploring →</button></div>
+ <div class="grid">
+ <div class="panel"><h3>🌳 The Forest</h3><p class="muted">A place of freedom, transformation, and discovery.</p></div><div class="panel"><h3>🎭 Disguise</h3><p class="muted">Identity and gender become central to the story.</p></div><div class="panel"><h3>💌 Romance</h3><p class="muted">Different forms of love and relationships.</p></div><div class="panel"><h3>🎪 Comedy</h3><p class="muted">Humor, misunderstandings, and happy endings.</p></div>
+ </div><div class="panel"><div class="pill">Essential question</div><h3>Can we truly discover who we are when we stop pretending to be someone else?</h3></div>
+</section>
+<section class="section" id="background">
+<h2>Background &amp; Context</h2><p class="muted">A little historical context helps us understand why Shakespeare's comedy is still relevant today.</p>
+<div class="panel"><div class="pill">The playwright</div><h3>William Shakespeare</h3><p class="muted">William Shakespeare (1564–1616) was an English playwright and poet. His works include tragedies, histories, and comedies. His plays explore human emotions, relationships, ambition, identity, and society.</p></div>
+<div class="panel"><div class="pill">Historical period</div><h3>The Elizabethan Era</h3><p class="muted">The play was written around 1599–1600, during the reign of Queen Elizabeth I. Theater was an important form of entertainment. On the English stage, female roles were performed by male actors, adding another layer to the play's exploration of gender and disguise.</p></div>
+<div class="panel"><div class="pill">Genre</div><h3>Pastoral Comedy</h3><p class="muted">Pastoral literature often contrasts the simplicity of country life with the problems of court or city life. Shakespeare uses the Forest of Arden as a setting where characters can escape social restrictions and reconsider their lives.</p></div>
+<div class="panel"><div class="pill">Setting</div><h3>The Forest of Arden</h3><p class="muted">The story begins in a duke's court and later moves to the Forest of Arden. The forest becomes a symbolic space for freedom, personal growth, and new beginnings.</p></div>
+</section>
+<section class="section" id="plot"><h2>Plot Summary</h2><p class="muted">Explore the story through its five acts.</p>
+<div class="panel"><div class="pill">Act I · Conflict</div><h3>A Complicated Beginning</h3><p class="muted">Orlando feels mistreated by his older brother Oliver. Meanwhile, Rosalind lives at court with her cousin Celia, but Duke Frederick banishes her. Rosalind and Celia decide to escape together, with Rosalind disguising herself as a young man named Ganymede.</p></div>
+<div class="panel"><div class="pill">Act II · Escape</div><h3>Into the Forest</h3><p class="muted">Rosalind, Celia, and Touchstone arrive in the Forest of Arden. Orlando also escapes there with his servant Adam. The forest becomes a refuge from court politics and conflict.</p></div>
+<div class="panel"><div class="pill">Act III · Romance</div><h3>Love and Disguise</h3><p class="muted">Orlando falls in love with Rosalind and writes poems about her. Disguised as Ganymede, Rosalind meets him and offers to help him practice being in love. She secretly tests his feelings while hiding her real identity.</p></div>
+<div class="panel"><div class="pill">Act IV · Revelation</div><h3>A Web of Relationships</h3><p class="muted">Several romantic relationships develop. Rosalind continues her playful lessons with Orlando. Other characters also experience love, jealousy, and emotional transformation.</p></div>
+<div class="panel"><div class="pill">Act V · Resolution</div><h3>A Happy Ending</h3><p class="muted">Rosalind reveals her true identity. Multiple couples are united in marriage, and Duke Frederick's change of heart restores harmony. The play ends with celebration and reconciliation.</p></div>
+</section>
+<section class="section" id="characters"><h2>Character Analysis</h2><p class="muted">Meet the people who bring the Forest of Arden to life.</p><div class="grid">
+<div class="character"><h3>👑 Rosalind</h3><div class="pill">The protagonist</div><p class="muted">Intelligent, witty, and independent. She disguises herself as Ganymede and uses her disguise to explore love and identity.</p></div>
+<div class="character"><h3>💌 Orlando</h3><div class="pill">The romantic hero</div><p class="muted">Kind-hearted and brave. He falls in love with Rosalind and writes poems expressing his affection.</p></div>
+<div class="character"><h3>🌸 Celia</h3><div class="pill">Rosalind's cousin</div><p class="muted">Loyal, caring, and supportive. She leaves the court to accompany Rosalind into the forest.</p></div>
+<div class="character"><h3>⚔️ Oliver</h3><div class="pill">Orlando's brother</div><p class="muted">Initially cruel and jealous, but he eventually changes after experiencing life in the forest.</p></div>
+<div class="character"><h3>🎭 Jaques</h3><div class="pill">The philosopher</div><p class="muted">A thoughtful and melancholy character. He reflects on human behavior and the stages of life.</p></div>
+<div class="character"><h3>🎪 Touchstone</h3><div class="pill">The fool</div><p class="muted">A witty court jester who uses humor and clever language to comment on society.</p></div>
+<div class="character"><h3>🌿 Phebe</h3><div class="pill">The shepherdess</div><p class="muted">A shepherdess who initially rejects Silvius but becomes interested in Ganymede.</p></div>
+<div class="character"><h3>🐑 Silvius</h3><div class="pill">The shepherd</div><p class="muted">A young shepherd deeply in love with Phebe. His devotion represents idealized romantic love.</p></div>
+</div></section>
+<section class="section" id="themes"><h2>Themes &amp; Symbols</h2>
+<div class="panel"><h3>1. Love in Different Forms</h3><p class="muted">The play explores romantic love, friendship, loyalty, and family relationships. Shakespeare shows that love can be joyful, confusing, and sometimes unrealistic.</p></div>
+<div class="panel"><h3>2. Identity &amp; Disguise</h3><p class="muted">Rosalind's disguise as Ganymede challenges traditional ideas about gender and identity. It allows her to express herself in ways that would be difficult at court.</p></div>
+<div class="panel"><h3>3. Nature vs. Society</h3><p class="muted">The court represents hierarchy, conflict, and power. The forest offers freedom and an opportunity for personal growth, although it is not entirely free from problems.</p></div>
+<div class="panel"><h3>4. Freedom &amp; Transformation</h3><p class="muted">Characters change when they leave the familiar world of the court. Their experiences in Arden encourage forgiveness, self-discovery, and new beginnings.</p></div>
+<div class="panel"><h3>Important Symbols</h3><ul><li>🌳 <b>The Forest:</b> Freedom and self-discovery.</li><li>🎭 <b>Disguise:</b> Hidden identity and transformation.</li><li>💌 <b>Love Poems:</b> Romantic idealism and expression.</li><li>🏰 <b>The Court:</b> Social hierarchy and political conflict.</li></ul></div>
+</section>
+<section class="section" id="discussion"><h2>Discussion Room</h2><p class="muted">Think deeper. There is no need to have only one correct interpretation.</p>
+<div class="panel"><div class="pill">Question 01</div><h3>Why does Rosalind choose to disguise herself as Ganymede?</h3><p class="muted">Consider safety, freedom, social expectations, and gender roles.</p></div>
+<div class="panel"><div class="pill">Question 02</div><h3>Is the Forest of Arden better than the court?</h3><p class="muted">Think about the advantages and disadvantages of both environments.</p></div>
+<div class="panel"><div class="pill">Question 03</div><h3>Does disguise help people discover their true identity?</h3><p class="muted">Connect Rosalind's experience to the idea of self-expression.</p></div>
+<div class="panel"><div class="pill">Question 04</div><h3>What does Shakespeare suggest about romantic love?</h3><p class="muted">Compare Orlando and Rosalind with Silvius and Phebe.</p></div>
+<div class="panel"><div class="pill">Your reflection</div><label for="reflection">Write your thoughts here</label><textarea id="reflection" rows="5" placeholder="I think the most interesting part of the play is..."></textarea><button class="action" id="copyReflection">Copy my reflection</button> <span id="copyStatus" class="muted" aria-live="polite"></span></div>
+</section>
+<section class="section" id="quiz"><h2>Knowledge Check</h2><p class="muted">Test what you have learned about the play!</p>
+<div class="panel"><div style="display:flex;justify-content:space-between" class="muted"><span id="qCount">Question 1 of 5</span><span id="qScore">Score: 0</span></div><div class="progress"><span id="qProgress"></span></div><h3 id="qQuestion">Who is the main protagonist?</h3><div id="qAnswers"></div><p id="qFeedback" class="muted" aria-live="polite"></p><button id="qNext" class="action" disabled>Next question →</button><div id="qResult" hidden style="text-align:center;padding:20px"><div style="font-size:38px">🌿</div><h3>Well done!</h3><p id="qFinal" class="muted"></p><button id="qRestart" class="action">Try again</button></div></div>
+</section>
+<div class="line"></div><footer><div style="font:22px Georgia">“All the world's a stage.”</div><p>Inspired by William Shakespeare · As You Like It</p><p>An educational student reading studio · Open access</p></footer>
+</main>
+<script>
+(()=>{const root=document;const tabs=[...root.querySelectorAll('[data-tab]')],sections=[...root.querySelectorAll('.section')];function go(id){tabs.forEach(b=>b.classList.toggle('active',b.dataset.tab===id));sections.forEach(s=>s.classList.toggle('active',s.id===id));window.scrollTo({top:0,behavior:'smooth'});}tabs.forEach(b=>b.addEventListener('click',()=>go(b.dataset.tab)));root.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
+root.querySelector('#copyReflection').addEventListener('click',async()=>{let t=root.querySelector('#reflection').value,s=root.querySelector('#copyStatus');if(!t.trim()){s.textContent='Write something first!';return;}try{await navigator.clipboard.writeText(t);s.textContent='Copied!';}catch(e){s.textContent='Select and copy your text manually.';}});
+const qs=[{q:'Who is the main protagonist?',a:['Celia','Rosalind','Phebe','Audrey'],c:1,e:'Rosalind is the central character who disguises herself as Ganymede.'},{q:'Where does most of the story take place?',a:['London','A castle in France','The Forest of Arden','A village in Italy'],c:2,e:'The Forest of Arden is the main setting of the play.'},{q:'What name does Rosalind use in disguise?',a:['Ganymede','Silvius','Adam','Jaques'],c:0,e:'Rosalind disguises herself as a young man named Ganymede.'},{q:'Who is Rosalind’s loyal cousin?',a:['Phebe','Audrey','Celia','Oliver'],c:2,e:'Celia leaves the court with Rosalind and supports her throughout the play.'},{q:'What genre best describes As You Like It?',a:['Tragedy','Pastoral comedy','Historical drama','Epic poem'],c:1,e:'It is a pastoral comedy featuring romance, humor, and reconciliation.'}];let i=0,score=0,answered=false;const $=id=>root.getElementById(id);function render(){let q=qs[i];answered=false;$('qCount').textContent=`Question ${i+1} of 5`;$('qScore').textContent=`Score: ${score}`;$('qProgress').style.width=((i+1)/5*100)+'%';$('qQuestion').textContent=q.q;$('qFeedback').textContent='';$('qNext').disabled=true;$('qNext').textContent=i===4?'See my result →':'Next question →';$('qAnswers').innerHTML='';q.a.forEach((a,j)=>{let b=document.createElement('button');b.className='answer';b.textContent=String.fromCharCode(65+j)+'. '+a;b.addEventListener('click',()=>{if(answered)return;answered=true;let correct=j===q.c;if(correct)score++;[...$('qAnswers').children].forEach((el,k)=>{el.disabled=true;if(k===q.c)el.classList.add('correct');else if(k===j)el.classList.add('wrong');});$('qScore').textContent='Score: '+score;$('qFeedback').textContent=(correct?'✓ Correct! ':'Not quite. ')+q.e;$('qNext').disabled=false;});$('qAnswers').appendChild(b);});}
+$('qNext').addEventListener('click',()=>{if(i<4){i++;render();}else{$('qAnswers').hidden=true;$('qQuestion').hidden=true;$('qFeedback').hidden=true;$('qNext').hidden=true;$('qResult').hidden=false;$('qFinal').textContent=`You scored ${score} out of 5. ${score>=4?'Excellent work!':score>=3?'Good job! Keep exploring the play.':'Keep learning — you can try again!'}`;}});$('qRestart').addEventListener('click',()=>{i=0;score=0;$('qAnswers').hidden=false;$('qQuestion').hidden=false;$('qFeedback').hidden=false;$('qNext').hidden=false;$('qResult').hidden=true;render();});render();})();
+</script>
+</body></html>
